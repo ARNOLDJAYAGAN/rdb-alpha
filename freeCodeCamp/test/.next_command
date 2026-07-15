@@ -248,3 +248,19 @@ ls --color=auto
 mv client/assets/fonts/roboto-bold.woff
 touch client/assets/fonts/roboto-bold.woff
 touch client/assets/fonts/roboto-light.woff
+find
+find -name fonts
+cd fonts
+ls --color=auto
+pwd
+cd ..
+ls --color=auto
+rm roboto-bold.woff
+find -name fonts
+ls --color=auto -name fonts
+ls --color=auto -l fonts
+find -l fonts
+ls --color=auto -l
+ls --color=auto
+find
+find client/assets/fonts
