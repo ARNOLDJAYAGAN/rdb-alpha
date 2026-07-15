@@ -99,3 +99,8 @@ ls --color=auto
 ls --color=auto --help
 clear
 ls --color=auto -a
+cd ..
+cd .
+cd .
+cd website
+cd .
