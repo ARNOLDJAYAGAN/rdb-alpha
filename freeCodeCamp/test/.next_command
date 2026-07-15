@@ -162,3 +162,5 @@ __vsc_prompt_cmd_original
 find -help
 -help
 find --help
+clear
+find -name index.html
