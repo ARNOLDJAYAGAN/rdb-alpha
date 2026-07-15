@@ -52,3 +52,5 @@ ls --color=auto
 more package.json
 clear
 ls --color=auto
+more node_modules
+cd node_modules
