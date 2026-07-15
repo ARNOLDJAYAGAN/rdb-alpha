@@ -94,3 +94,6 @@ touch index.js
 touch .gitigmore
 touch .gitignore
 ls --color=auto
+--help ls
+--help
+ls --color=auto --help
