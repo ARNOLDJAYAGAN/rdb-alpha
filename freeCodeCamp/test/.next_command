@@ -275,3 +275,4 @@ rm --help
 __vsc_prompt_cmd_original
 -r fonts
 rm -r fonts
+ls --color=auto
