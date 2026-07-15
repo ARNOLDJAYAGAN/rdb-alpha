@@ -97,3 +97,5 @@ ls --color=auto
 --help ls
 --help
 ls --color=auto --help
+clear
+ls --color=auto -a
