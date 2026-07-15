@@ -264,3 +264,4 @@ ls --color=auto -l
 ls --color=auto
 find
 find client/assets/fonts
+touch client/assets/fonts/lato-bold.ttf
