@@ -93,3 +93,4 @@ clear
 touch index.js
 touch .gitigmore
 touch .gitignore
+ls --color=auto
