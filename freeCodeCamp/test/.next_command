@@ -215,3 +215,14 @@ mv images/footer.jpeg client/assets/images
 find
 rmdir images
 rm images/background.jpg
+rmdir images
+rmdir images
+clear
+ls --color=auto
+find
+cd images
+ls --color=auto
+rm website
+ls --color=auto
+cd ..
+rmdir images
