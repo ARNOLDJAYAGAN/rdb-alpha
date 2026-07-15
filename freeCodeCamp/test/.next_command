@@ -179,3 +179,28 @@ pwd
 cd ../../..
 cd images
 ls --color=auto
+__vsc_prompt_cmd_original
+mv header.png website
+mv header.png ..
+pwd
+cd ..
+ls --color=auto
+find -name header.png
+cd images
+find -name header.png
+cd ..
+ls --color=auto
+cd images
+ls --color=auto
+touch header.png
+ls --color=auto
+mv header.png website
+ls --color=auto
+cd ..
+pwd
+ls --color=auto
+images
+cd images
+ls --color=auto
+touch header.png
+mv header.png ..
