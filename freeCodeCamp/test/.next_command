@@ -227,3 +227,10 @@ ls --color=auto
 cd ..
 rmdir images
 ls --color=auto
+mkdir icons client/assets
+mkdir icons client/assets
+mkdir icons client
+mkdir icons client/assets
+find -name assets
+mkdir icons client/assets
+mkdir client/assets/icons
